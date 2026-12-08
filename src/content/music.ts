@@ -14,10 +14,8 @@ export const spotifyAlbums = [
   { title: 'Live at Zoetropolis', year: 2019, spotifyId: '4xpm9IcTxIa03Onxowpdvs' },
 ]
 
-export const social = [
-  { label: 'Instagram', href: 'https://www.instagram.com/johnobrienmusic/' },
-  { label: 'YouTube', href: 'https://www.youtube.com/channel/UCCttnCgOwvd43Nqus_E3qmQ' },
-  { label: 'Spotify', href: 'https://open.spotify.com/artist/29YTYnDCg0GXNGv3pSgn7t' },
-]
+export const social = [{ label: 'Instagram', href: 'https://www.instagram.com/johnobrienmusic/' }]
+
+export const clockReadsSpotifyUrl = 'https://open.spotify.com/artist/29YTYnDCg0GXNGv3pSgn7t'
 
 export const contactEmail = 'johnrobrien.music@gmail.com'

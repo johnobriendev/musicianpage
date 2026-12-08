@@ -1,7 +1,8 @@
 import type { Metadata } from 'next'
 import Photo from '@/components/Photo'
 import PageTitle from '@/components/PageTitle'
-import { contactEmail, social } from '@/content/music'
+import ContactForm from '@/components/ContactForm'
+import { social } from '@/content/music'
 import { alternates, getDictionary, resolveLang } from '@/i18n'
 
 type Props = { params: Promise<{ lang: string }> }
@@ -20,14 +21,10 @@ export default async function Contact({ params }: Props) {
       <PageTitle>{t.contact.title}</PageTitle>
       <div className="grid gap-10 md:grid-cols-[7fr_4fr] md:gap-14">
         <div className="flex flex-col gap-12">
-          <div className="flex flex-col gap-3">
+          <div className="flex flex-col gap-5">
             <p className="text-lg">{t.contact.intro}</p>
-            <a
-              href={`mailto:${contactEmail}`}
-              className="font-display text-[clamp(1.5rem,4.5vw,3rem)] leading-tight font-bold break-all text-cobalt underline decoration-[3px] underline-offset-[6px] hover:text-cobalt-deep"
-            >
-              {contactEmail}
-            </a>
+            <ContactForm labels={t.contact.form} disclaimer={t.contact.disclaimer} />
+            <p className="text-kraft">{t.contact.note}</p>
           </div>
           <section className="flex flex-col gap-3">
             <h2 className="label">{t.contact.elsewhere}</h2>
